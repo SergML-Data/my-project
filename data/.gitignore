@@ -1,0 +1,5 @@
+bin/
+data/data.txt
+.gtignore
+*.jpg
+*.png
